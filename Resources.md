@@ -19,3 +19,4 @@ These pages contain resources related to libraries, best practices, and developm
 ### Example repositories
 
 - [Example Hacker News Site](https://github.com/sveltejs/sites/tree/master/sites/hn.svelte.dev): good for understanding basic state and API calling.
+- [Immich](https://github.com/immich-app/immich/tree/main/web): good for seeing a production level Svelte site.
