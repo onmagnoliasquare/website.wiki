@@ -11,4 +11,11 @@ These pages contain resources related to libraries, best practices, and developm
 
 ## Svelte and SvelteKit
 
+### Testing
+
+- [Sveltest -- Testing in Svelte best practices](https://sveltest.dev/docs/testing-patterns)
+  - This source argues using playwright browser for component tests. Since we are a rather small shop, this is not too important, but is worth considering.
+
+### Example repositories
+
 - [Example Hacker News Site](https://github.com/sveltejs/sites/tree/master/sites/hn.svelte.dev): good for understanding basic state and API calling.
