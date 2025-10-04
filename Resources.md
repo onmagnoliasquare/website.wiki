@@ -11,6 +11,22 @@ These pages contain resources related to libraries, best practices, and developm
 
 ## Svelte and SvelteKit
 
+### Libraries
+
+#### State management
+
+- [Runed](https://runed.dev/docs): React-like utilities for state.
+
+#### Utilities
+
+- [Headless table](https://github.com/humanspeak/svelte-headless-table)
+- [Virtual list](https://github.com/humanspeak/svelte-virtual-list)
+- [Markdown renderer](https://github.com/humanspeak/svelte-markdown)
+
+#### Animation
+
+- [Svelte Motion](https://github.com/humanspeak/svelte-motion)
+
 ### Testing
 
 - [Sveltest -- Testing in Svelte best practices](https://sveltest.dev/docs/testing-patterns)
