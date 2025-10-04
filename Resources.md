@@ -13,15 +13,15 @@ These pages contain resources related to libraries, best practices, and developm
 
 ### Libraries
 
-#### State management
-
-- [Runed](https://runed.dev/docs): React-like utilities for state.
-
-#### Utilities
+#### Display
 
 - [Headless table](https://github.com/humanspeak/svelte-headless-table)
 - [Virtual list](https://github.com/humanspeak/svelte-virtual-list)
 - [Markdown renderer](https://github.com/humanspeak/svelte-markdown)
+
+#### Utilities
+
+- [Runed](https://runed.dev/docs): React-like utilities for state.
 
 #### Animation
 
