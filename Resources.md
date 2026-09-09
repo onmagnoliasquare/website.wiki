@@ -31,6 +31,7 @@ These pages contain resources related to libraries, best practices, and developm
 
 - [Sveltest -- Testing in Svelte best practices](https://sveltest.dev/docs/testing-patterns)
   - This source argues using playwright browser for component tests. Since we are a rather small shop, this is not too important, but is worth considering.
+- [Pragmatic Playwright Testing Guide](https://www.kyrre.dev/blog/the-pragmatic-guide-to-playwright-testing)
 
 ### Example repositories
 
